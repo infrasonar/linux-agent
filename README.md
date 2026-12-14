@@ -16,6 +16,9 @@ Environment                 | Default                       | Description
 `API_URI`                   | https://api.infrasonar.com    | InfraSonar API.
 `SKIP_VERIFY`               | _none_                        | Set to `1` or something else to skip certificate validation.
 `CHECK_SYSTEM_INTERVAL`     | `300`                         | Interval in seconds for the `system` check.
+`CHECK_DISK_INTERVAL`       | `300`                         | Interval in seconds for the `disk` check.
+`CHECK_MEMINFO_INTERVAL`    | `300`                         | Interval in seconds for the `memInfo` check.
+`CHECK_NETWORK_INTERVAL`    | `300`                         | Interval in seconds for the `network` check.
 
 
 ## Build
