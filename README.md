@@ -27,7 +27,7 @@ CGO_ENABLED=0 go build -trimpath -o linux-agent
 
 Download the latest release:
 ```bash
-wget https://github.com/infrasonar/linux-agent/releases/download/v0.1.0/linux-agent
+wget https://github.com/infrasonar/linux-agent/releases/download/v0.1.1/linux-agent
 ```
 
 > _The pre-build binary is build for the **linux-amd64** platform. For other platforms build from source using the command:_ `CGO_ENABLED=0 go build -o linux-agent`
